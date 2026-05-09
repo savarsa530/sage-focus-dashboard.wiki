@@ -36,11 +36,6 @@ You can use this space to jot down:
 - links  
 - TODOs  
 
-Anything that wants to live here later.
 
----
-
-## 🧚 Placeholder Complete
-Feel free to return when the words are ready to arrive.
 
 
